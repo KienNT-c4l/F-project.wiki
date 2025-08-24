@@ -55,7 +55,7 @@ Board borrowed for this project:
 # Source Code Organization
 [Project Repo](https://github.com/KienNT-c4l/F-project.git)
 # Schedule Page
-[Schedule Page]()
+[Schedule Page](https://github.com/KienNT-c4l/F-project/wiki/Schedule-Page)
 
 # Future Work
 1. Application supervision.
