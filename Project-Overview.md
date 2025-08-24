@@ -12,7 +12,7 @@ The proeject is aimed at builidng a generic Inter Process Communication Library.
 These features makes the use of library more integrated with an application and provides robust inter process communication.
 
 # Block Diagram
-![]()
+![model](https://github.com/KienNT-c4l/F-project/blob/main/lib.jpg)
 
 # Target Build System
 For this assignment, Buildroot will be used for building the application with for beaglebone.  
