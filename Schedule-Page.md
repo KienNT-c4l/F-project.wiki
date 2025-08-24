@@ -1,6 +1,6 @@
 # Sprint backlog
 
-| Target Milestone | Status | Owner | Issue Link |
+| Target Milestone | Status | Owner | Issue  |
 | --- | --- | --- | --- |
 | Sprint 1 | ✔️ | KienNT-c4l | [Setup the project](https://github.com/cu-ecen-aeld/final-project-KienNT-c4l123321/issues/3) |
 | Sprint 1 | ✔️ | KienNT-c4l | [Thread Management systems](https://github.com/cu-ecen-aeld/final-project-KienNT-c4l123321/issues/1) |
